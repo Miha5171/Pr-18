@@ -45,12 +45,6 @@ namespace Пр_18
             textBox3.Clear();
             textBox4.Clear();
         }
-
-        private void textBox1_TextChanged(object sender, EventArgs e)
-        {
-
-        }
-
         private void очиститьToolStripMenuItem_Click(object sender, EventArgs e)
         {
             textBox1.Clear();
@@ -68,6 +62,12 @@ namespace Пр_18
         {
             try
             {
+                if (!int.TryParse(textBox1.Text, out int number))
+                    MessageBox.Show("Ошибка: нужно ввести только цифры!", "Ошибка ввода", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                if (!int.TryParse(textBox2.Text, out int number1))
+                    MessageBox.Show("Ошибка: нужно ввести только цифры!", "Ошибка ввода", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                if (!int.TryParse(textBox3.Text, out int number2))
+                    MessageBox.Show("Ошибка: нужно ввести только цифры!", "Ошибка ввода", MessageBoxButtons.OK, MessageBoxIcon.Error);
                 double x, a, b, c;
                 double v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12;
                 a = Convert.ToDouble(textBox1.Text);
@@ -86,6 +86,7 @@ namespace Пр_18
                 v11 = 0.4 * v5;
                 v12 = v11 * b;
                 x = v10 + v12;
+                x = Math.Round(x, 4, MidpointRounding.AwayFromZero);
                 textBox4.Text = x.ToString();
             }
             catch (FormatException ex)
@@ -104,6 +105,13 @@ namespace Пр_18
         {
             try
             {
+
+                if (!int.TryParse(textBox1.Text, out int number))
+                    MessageBox.Show("Ошибка: нужно ввести только цифры!", "Ошибка ввода", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                if (!int.TryParse(textBox2.Text, out int number1))
+                    MessageBox.Show("Ошибка: нужно ввести только цифры!", "Ошибка ввода", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                if (!int.TryParse(textBox3.Text, out int number2))
+                    MessageBox.Show("Ошибка: нужно ввести только цифры!", "Ошибка ввода", MessageBoxButtons.OK, MessageBoxIcon.Error);
                 double x, a, b, c;
                 double v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12;
                 a = Convert.ToDouble(textBox1.Text);
@@ -134,6 +142,17 @@ namespace Пр_18
         private void label4_Click(object sender, EventArgs e)
         {
 
+        }
+
+        private void оПрограммеToolStripMenuItem1_Click(object sender, EventArgs e)
+        {
+            Form2 newF = new Form2();
+            newF.Show();
+        }
+
+        private void textBox4_TextChanged(object sender, EventArgs e)
+        {
+            textBox4.ReadOnly = true;
         }
     }
 }

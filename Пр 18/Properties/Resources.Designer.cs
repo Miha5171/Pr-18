@@ -63,6 +63,17 @@ namespace Пр_18.Properties {
         /// <summary>
         ///   Поиск локализованного ресурса типа System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap xzZfxrND_Poe1ARezp77UCyUPvDq1R5VIlXPNkOPhAWx2HeHxy9A_QFgoTkJXiqZi8q9aJjvbrDFtg5kY04Yl1YY {
+            get {
+                object obj = ResourceManager.GetObject("xzZfxrND-Poe1ARezp77UCyUPvDq1R5VIlXPNkOPhAWx2HeHxy9A_QFgoTkJXiqZi8q9aJjvbrDFtg5kY" +
+                        "04Yl1YY", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Поиск локализованного ресурса типа System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap Снимок_экрана_2026_12_18_164059 {
             get {
                 object obj = ResourceManager.GetObject("Снимок экрана 2026-12-18 164059", resourceCulture);

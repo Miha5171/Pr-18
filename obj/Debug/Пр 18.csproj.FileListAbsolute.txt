@@ -1,0 +1,21 @@
+D:\Users\1213-10\Documents\2-ИСП\Разумов\ОАиП\Пр 18\bin\Debug\Пр 18.exe.config
+D:\Users\1213-10\Documents\2-ИСП\Разумов\ОАиП\Пр 18\bin\Debug\Пр 18.exe
+D:\Users\1213-10\Documents\2-ИСП\Разумов\ОАиП\Пр 18\bin\Debug\Пр 18.pdb
+D:\Users\1213-10\Documents\2-ИСП\Разумов\ОАиП\Пр 18\obj\Debug\Пр 18.csproj.AssemblyReference.cache
+D:\Users\1213-10\Documents\2-ИСП\Разумов\ОАиП\Пр 18\obj\Debug\Пр_18.Form1.resources
+D:\Users\1213-10\Documents\2-ИСП\Разумов\ОАиП\Пр 18\obj\Debug\Пр_18.Properties.Resources.resources
+D:\Users\1213-10\Documents\2-ИСП\Разумов\ОАиП\Пр 18\obj\Debug\Пр 18.csproj.GenerateResource.cache
+D:\Users\1213-10\Documents\2-ИСП\Разумов\ОАиП\Пр 18\obj\Debug\Пр 18.csproj.CoreCompileInputs.cache
+D:\Users\1213-10\Documents\2-ИСП\Разумов\ОАиП\Пр 18\obj\Debug\Пр 18.exe
+D:\Users\1213-10\Documents\2-ИСП\Разумов\ОАиП\Пр 18\obj\Debug\Пр 18.pdb
+C:\Users\razum\source\repos\Miha5171\Pr-18\Пр 18\bin\Debug\Пр 18.exe.config
+C:\Users\razum\source\repos\Miha5171\Pr-18\Пр 18\bin\Debug\Пр 18.exe
+C:\Users\razum\source\repos\Miha5171\Pr-18\Пр 18\bin\Debug\Пр 18.pdb
+C:\Users\razum\source\repos\Miha5171\Pr-18\Пр 18\obj\Debug\Пр 18.csproj.AssemblyReference.cache
+C:\Users\razum\source\repos\Miha5171\Pr-18\Пр 18\obj\Debug\Пр_18.Form1.resources
+C:\Users\razum\source\repos\Miha5171\Pr-18\Пр 18\obj\Debug\Пр_18.Form2.resources
+C:\Users\razum\source\repos\Miha5171\Pr-18\Пр 18\obj\Debug\Пр_18.Properties.Resources.resources
+C:\Users\razum\source\repos\Miha5171\Pr-18\Пр 18\obj\Debug\Пр 18.csproj.GenerateResource.cache
+C:\Users\razum\source\repos\Miha5171\Pr-18\Пр 18\obj\Debug\Пр 18.csproj.CoreCompileInputs.cache
+C:\Users\razum\source\repos\Miha5171\Pr-18\Пр 18\obj\Debug\Пр 18.exe
+C:\Users\razum\source\repos\Miha5171\Pr-18\Пр 18\obj\Debug\Пр 18.pdb
